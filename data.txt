@@ -1,0 +1,4 @@
+A language model learns statistical patterns in sequences. It predicts a next token from the tokens that came before it.
+Attention lets representations exchange information across positions. A causal mask prevents the model from looking ahead.
+The transformer uses attention, feed-forward layers, residual connections, and normalization to process context.
+Learning is iterative: compute predictions, measure the loss, calculate gradients, and update parameters.
